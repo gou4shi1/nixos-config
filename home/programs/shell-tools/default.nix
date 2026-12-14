@@ -5,7 +5,7 @@ let
 in {
   home.packages = with pkgs; [
     ripgrep highlight bfs fd lnav pokeget-rs
-    herdr codex pi-coding-agent
+    herdr codex pi-coding-agent qmd
   ];
 
   programs.zsh = {

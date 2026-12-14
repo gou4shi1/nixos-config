@@ -19,6 +19,7 @@ in
   xfconf-helper = final.callPackage ../pkgs/xfconf-helper { };
   corplink = final.callPackage ../pkgs/corplink { };
   sync-clipboard = final.callPackage ../pkgs/sync-clipboard { };
+  qmd = final.callPackage ../pkgs/qmd { };
   lenovo-legion-module = prev.linuxPackages.lenovo-legion-module.overrideAttrs (old: {
     patches = [ ../pkgs/lenovo-legion-module/y9000p2024.diff ];
   });

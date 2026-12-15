@@ -103,7 +103,7 @@ in {
       v = "nvim";
       gv = "gvim";
       # VCS
-      origin = "git fetch origin $(current_branch) && git reset --hard origin/$(current_branch)";
+      origin = "git fetch origin $(git_current_branch) && git reset --hard origin/$(git_current_branch)";
       lg = "lazygit";
       ap = "arc patch --nobranch";
       ac = "arc diff --nounit HEAD~ --create";
